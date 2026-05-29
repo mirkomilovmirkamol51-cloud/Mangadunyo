@@ -1,0 +1,121 @@
+/* ==========================================================================
+   Header Component
+   ==========================================================================
+   Premium header with glass/backdrop blur effect, sticky behavior,
+   and smooth scroll transitions.
+   ========================================================================== */
+
+/* Base header */
+.header {
+  position: relative;
+  width: 100%;
+  background-color: transparent;
+  transition: background-color var(--transition-base),
+              box-shadow var(--transition-base),
+              border-color var(--transition-base);
+  z-index: var(--z-sticky);
+}
+
+/* Sticky variant - fixed to top with glass effect */
+.header--sticky {
+  position: sticky;
+  top: 0;
+  background-color: rgba(2, 11, 45, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+/* Scrolled state - darker, more opaque background */
+.header--scrolled {
+  background-color: rgba(2, 11, 45, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: var(--shadow-md);
+  border-bottom: 1px solid var(--border);
+}
+
+[data-theme="light"] .header--sticky {
+  background-color: rgba(246, 248, 255, 0.7);
+}
+
+[data-theme="light"] .header--scrolled {
+  background-color: rgba(246, 248, 255, 0.92);
+}
+
+/* Container inside header */
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: var(--space-4) var(--space-6);
+}
+
+/* Logo area */
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: opacity var(--transition-fast);
+}
+
+.header__logo:hover {
+  opacity: 0.85;
+}
+
+/* Navigation */
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+/* Navigation link */
+.header__nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-2) var(--space-3);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  transition: color var(--transition-fast),
+              background-color var(--transition-fast);
+}
+
+.header__nav-link:hover {
+  color: var(--text-primary);
+  background-color: var(--surface-hover);
+}
+
+/* Active link state */
+.header__nav-link--active {
+  color: var(--primary);
+}
+
+.header__nav-link--active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: var(--space-3);
+  right: var(--space-3);
+  height: 2px;
+  background-color: var(--primary);
+  border-radius: var(--radius-full);
+}
+
+/* Actions area (search, user menu, etc.) */
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
