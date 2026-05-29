@@ -80,19 +80,19 @@
 
 /* Animation utility classes */
 .animate-fade-in {
-  animation: fadeIn var(--transition-base) ease both;
+  animation: fadeIn var(--duration-base) var(--easing-default) both;
 }
 
 .animate-slide-up {
-  animation: slideUp var(--transition-base) ease both;
+  animation: slideUp var(--duration-base) var(--easing-default) both;
 }
 
 .animate-slide-down {
-  animation: slideDown var(--transition-base) ease both;
+  animation: slideDown var(--duration-base) var(--easing-default) both;
 }
 
 .animate-scale-in {
-  animation: scaleIn var(--transition-base) ease both;
+  animation: scaleIn var(--duration-base) var(--easing-default) both;
 }
 
 .animate-pulse {

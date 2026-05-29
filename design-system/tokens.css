@@ -174,7 +174,7 @@
   --glow-color-subtle: rgba(45, 107, 255, 0.1);
 
   /* Card overlay - darker for light mode to ensure text contrast */
-  --card-overlay-end: rgba(0, 0, 0, 0.7);
+  --card-overlay-end: rgba(0, 0, 0, 0.5);
 
   /* Shadows - Light Theme */
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
