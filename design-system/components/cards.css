@@ -68,7 +68,7 @@
   background: linear-gradient(
     to bottom,
     transparent 40%,
-    var(--bg-primary) 100%
+    var(--card-overlay-end) 100%
   );
   pointer-events: none;
 }

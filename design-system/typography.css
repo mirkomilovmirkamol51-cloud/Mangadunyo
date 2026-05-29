@@ -10,8 +10,8 @@
    Font Imports - Google Fonts
    Loading Latin and Cyrillic subsets for multilingual support.
    -------------------------------------------------------------------------- */
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&subset=latin,latin-ext,cyrillic&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&subset=latin,latin-ext,cyrillic,cyrillic-ext&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 /* --------------------------------------------------------------------------
    Font Family Variables

@@ -35,6 +35,28 @@
   /* Borders */
   --border: rgba(255, 255, 255, 0.08);
 
+  /* Semantic / Validation colors */
+  --color-error: #EF4444;
+  --color-error-soft: rgba(239, 68, 68, 0.2);
+  --color-success: #22C55E;
+  --color-success-soft: rgba(34, 197, 94, 0.2);
+  --color-warning: #F59E0B;
+  --color-warning-soft: rgba(245, 158, 11, 0.2);
+
+  /* Glass / overlay tokens */
+  --glass-bg: rgba(8, 24, 80, 0.6);
+  --header-glass-bg: rgba(2, 11, 45, 0.7);
+  --header-glass-bg-scrolled: rgba(2, 11, 45, 0.92);
+
+  /* Glow tokens (derived from --primary RGB channels) */
+  --glow-color: rgba(45, 107, 255, 0.2);
+  --glow-color-md: rgba(45, 107, 255, 0.3);
+  --glow-color-lg: rgba(45, 107, 255, 0.4);
+  --glow-color-subtle: rgba(45, 107, 255, 0.15);
+
+  /* Card overlay */
+  --card-overlay-end: var(--bg-primary);
+
   /* --------------------------------------------------------------------------
      Spacing Scale (4px base unit)
      -------------------------------------------------------------------------- */
@@ -85,11 +107,21 @@
 
   /* --------------------------------------------------------------------------
      Transition Tokens
+     Duration and easing are split for independent use (e.g. Tailwind).
+     Shorthand tokens remain for convenience in component CSS.
      -------------------------------------------------------------------------- */
-  --transition-fast: 150ms ease;
-  --transition-base: 250ms ease;
-  --transition-slow: 400ms ease;
-  --transition-bounce: 500ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 400ms;
+  --duration-bounce: 500ms;
+
+  --easing-default: ease;
+  --easing-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+  --transition-fast: var(--duration-fast) var(--easing-default);
+  --transition-base: var(--duration-base) var(--easing-default);
+  --transition-slow: var(--duration-slow) var(--easing-default);
+  --transition-bounce: var(--duration-bounce) var(--easing-bounce);
 }
 
 /* --------------------------------------------------------------------------
@@ -121,6 +153,28 @@
 
   /* Borders */
   --border: #E2E8F0;
+
+  /* Semantic / Validation colors */
+  --color-error: #DC2626;
+  --color-error-soft: rgba(220, 38, 38, 0.15);
+  --color-success: #16A34A;
+  --color-success-soft: rgba(22, 163, 74, 0.15);
+  --color-warning: #D97706;
+  --color-warning-soft: rgba(217, 119, 6, 0.15);
+
+  /* Glass / overlay tokens */
+  --glass-bg: rgba(255, 255, 255, 0.6);
+  --header-glass-bg: rgba(246, 248, 255, 0.7);
+  --header-glass-bg-scrolled: rgba(246, 248, 255, 0.92);
+
+  /* Glow tokens */
+  --glow-color: rgba(45, 107, 255, 0.15);
+  --glow-color-md: rgba(45, 107, 255, 0.2);
+  --glow-color-lg: rgba(45, 107, 255, 0.25);
+  --glow-color-subtle: rgba(45, 107, 255, 0.1);
+
+  /* Card overlay - darker for light mode to ensure text contrast */
+  --card-overlay-end: rgba(0, 0, 0, 0.7);
 
   /* Shadows - Light Theme */
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);

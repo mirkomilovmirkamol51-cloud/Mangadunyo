@@ -20,7 +20,7 @@
 .header--sticky {
   position: sticky;
   top: 0;
-  background-color: rgba(2, 11, 45, 0.7);
+  background-color: var(--header-glass-bg);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
@@ -28,19 +28,11 @@
 
 /* Scrolled state - darker, more opaque background */
 .header--scrolled {
-  background-color: rgba(2, 11, 45, 0.92);
+  background-color: var(--header-glass-bg-scrolled);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   box-shadow: var(--shadow-md);
   border-bottom: 1px solid var(--border);
-}
-
-[data-theme="light"] .header--sticky {
-  background-color: rgba(246, 248, 255, 0.7);
-}
-
-[data-theme="light"] .header--scrolled {
-  background-color: rgba(246, 248, 255, 0.92);
 }
 
 /* Container inside header */

@@ -45,6 +45,18 @@ module.exports = {
         border: {
           DEFAULT: 'var(--border)',
         },
+        error: {
+          DEFAULT: 'var(--color-error)',
+          soft: 'var(--color-error-soft)',
+        },
+        success: {
+          DEFAULT: 'var(--color-success)',
+          soft: 'var(--color-success-soft)',
+        },
+        warning: {
+          DEFAULT: 'var(--color-warning)',
+          soft: 'var(--color-warning-soft)',
+        },
       },
 
       /* --------------------------------------------------------------------
@@ -113,20 +125,22 @@ module.exports = {
 
       /* --------------------------------------------------------------------
          Transition Duration
-         Values extracted from the transition shorthand tokens.
+         References the split duration tokens from tokens.css.
          -------------------------------------------------------------------- */
       transitionDuration: {
-        fast: '150ms',
-        base: '250ms',
-        slow: '400ms',
-        bounce: '500ms',
+        fast: 'var(--duration-fast)',
+        base: 'var(--duration-base)',
+        slow: 'var(--duration-slow)',
+        bounce: 'var(--duration-bounce)',
       },
 
       /* --------------------------------------------------------------------
          Transition Timing Function
+         References the split easing tokens from tokens.css.
          -------------------------------------------------------------------- */
       transitionTimingFunction: {
-        bounce: 'cubic-bezier(0.68, -0.55, 0.265, 1.55)',
+        DEFAULT: 'var(--easing-default)',
+        bounce: 'var(--easing-bounce)',
       },
 
       /* --------------------------------------------------------------------

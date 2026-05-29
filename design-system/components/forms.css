@@ -48,20 +48,20 @@
   box-shadow: 0 0 0 3px var(--primary-soft);
 }
 
-/* Validation states - using component-level custom properties for theming */
+/* Validation states - using semantic color tokens */
 .form-input--error {
-  border-color: var(--form-error, var(--accent-hover));
-  box-shadow: 0 0 0 3px var(--form-error-ring, var(--primary-soft));
+  border-color: var(--color-error);
+  box-shadow: 0 0 0 3px var(--color-error-soft);
 }
 
 .form-input--success {
-  border-color: var(--form-success, var(--primary));
-  box-shadow: 0 0 0 3px var(--form-success-ring, var(--primary-soft));
+  border-color: var(--color-success);
+  box-shadow: 0 0 0 3px var(--color-success-soft);
 }
 
 .form-input--warning {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--form-warning-ring, var(--primary-soft));
+  border-color: var(--color-warning);
+  box-shadow: 0 0 0 3px var(--color-warning-soft);
 }
 
 /* Large input */
@@ -84,7 +84,7 @@
 .form-error-text {
   margin-top: var(--space-2);
   font-size: 0.8125rem;
-  color: var(--form-error, var(--accent-hover));
+  color: var(--color-error);
 }
 
 /* ---------------------------------------------------------------------------
