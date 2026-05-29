@@ -1,0 +1,132 @@
+/* ==========================================================================
+   Modal Component
+   ==========================================================================
+   Dialog/modal with backdrop blur, centered content, and open/close transitions.
+   ========================================================================== */
+
+/* Modal root - hidden by default */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-base),
+              visibility var(--transition-base);
+  z-index: var(--z-modal);
+}
+
+/* Open state */
+.modal--open {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Backdrop */
+.modal__backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(2, 11, 45, 0.8);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: var(--z-modal-backdrop);
+}
+
+[data-theme="light"] .modal__backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Content container */
+.modal__content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 32rem;
+  max-height: 90vh;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xl);
+  overflow: hidden;
+  z-index: var(--z-modal);
+  transform: scale(0.95);
+  transition: transform var(--transition-base);
+}
+
+.modal--open .modal__content {
+  transform: scale(1);
+}
+
+/* Header */
+.modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-5) var(--space-6);
+  border-bottom: 1px solid var(--border);
+}
+
+/* Title */
+.modal__title {
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+/* Close button */
+.modal__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--space-8);
+  height: var(--space-8);
+  background-color: transparent;
+  border: none;
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color var(--transition-fast),
+              background-color var(--transition-fast);
+}
+
+.modal__close:hover {
+  color: var(--text-primary);
+  background-color: var(--surface-hover);
+}
+
+/* Body */
+.modal__body {
+  padding: var(--space-6);
+  overflow-y: auto;
+  flex: 1;
+  color: var(--text-secondary);
+}
+
+/* Footer */
+.modal__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-6);
+  border-top: 1px solid var(--border);
+}
+
+/* ---------------------------------------------------------------------------
+   Size Variants
+   --------------------------------------------------------------------------- */
+
+/* Small */
+.modal--sm .modal__content {
+  max-width: 24rem;
+}
+
+/* Large */
+.modal--lg .modal__content {
+  max-width: 42rem;
+}
